@@ -1,0 +1,36 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.lead {
+  background: #111111;
+  color: #ffffff;
+}
+
+.trail {
+  background: #3f3f46;
+  color: #ffffff;
+}
+
+.cbo {
+  background: #e6f1fb;
+  color: #185fa5;
+}
+
+.shadow {
+  background: rgba(212, 175, 55, 0.12);
+  color: #856a0a;
+  border: 0.5px dashed #d4af37;
+}
+
+.table {
+  background: #f4f4f5;
+  color: #71717a;
+}

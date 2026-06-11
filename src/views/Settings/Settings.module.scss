@@ -1,0 +1,173 @@
+.page {
+  padding: 28px 32px;
+  max-width: 760px;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+
+  h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--color-zblack);
+    margin-bottom: 2px;
+  }
+
+  p {
+    font-size: 13px;
+    color: var(--color-muted);
+  }
+}
+
+.section {
+  background: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.sectionHeader {
+  padding: 14px 20px;
+  border-bottom: 0.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  h2 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-zblack);
+  }
+}
+
+.sectionBody {
+  padding: 16px 20px;
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  padding: 8px 0;
+  border-bottom: 0.5px solid var(--color-border);
+}
+
+.gradeBadge {
+  display: inline-flex;
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: var(--color-zgold);
+  color: var(--color-zblack);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+// ── User selector ────────────────────────────────
+.userList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.userRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 0.5px solid var(--color-border);
+  cursor: pointer;
+  transition: background 0.1s, border-color 0.1s;
+
+  &:hover {
+    background: var(--color-zbg);
+    border-color: #d4d4d8;
+  }
+
+  &.active {
+    background: var(--color-zblack);
+    border-color: var(--color-zblack);
+    color: #fff;
+
+    .userName {
+      color: #fff;
+    }
+
+    .userMeta {
+      color: var(--color-zgold);
+    }
+  }
+}
+
+.userName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.userMeta {
+  font-size: 11px;
+  color: var(--color-muted);
+}
+
+.activeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-zgold);
+}
+
+// ── Admin table ──────────────────────────────────
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.th {
+  text-align: left;
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 0.5px solid var(--color-border);
+}
+
+.td {
+  padding: 9px 10px;
+  border-bottom: 0.5px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.adminBadge {
+  display: inline-flex;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--color-zblack);
+  color: #fff;
+}

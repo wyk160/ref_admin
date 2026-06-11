@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add *)",
+      "PowerShell($env:CI = \"true\"; Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; pnpm install)",
+      "PowerShell($env:CI = \"true\"; Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; pnpm add react-router-dom @tanstack/react-query lucide-react)",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; $env:CI = \"true\"; node \".\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --noEmit 2>&1 | Select-Object -First 80)",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; $env:CI = \"true\"; node \".\\\\node_modules\\\\vite\\\\bin\\\\vite.js\" build 2>&1 | Select-Object -First 50)",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; $env:CI = \"true\"; node \".\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --noEmit 2>&1; if \\($LASTEXITCODE -eq 0\\) { Write-Host \"TS OK\" } else { Write-Host \"TS ERRORS\" })",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; $env:CI = \"true\"; node \".\\\\node_modules\\\\vite\\\\bin\\\\vite.js\" build 2>&1 | Select-Object -Last 8)",
+      "PowerShell($env:CI = \"true\"; Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; pnpm install 2>&1 | Select-Object -Last 10)",
+      "PowerShell($env:CI = \"true\"; Set-Location \"c:\\\\Users\\\\원유경\\\\OneDrive\\\\Desktop\\\\ref-master\"; pnpm install 2>&1 | Select-Object -Last 12)"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+.page {
+  padding: 28px 32px;
+  max-width: 900px;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+
+  h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--color-zblack);
+    margin-bottom: 2px;
+  }
+
+  p {
+    font-size: 13px;
+    color: var(--color-muted);
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  transition: box-shadow 0.15s;
+
+  &.current {
+    border: 1.5px solid var(--color-zgold);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+  }
+
+  &.past {
+    opacity: 0.5;
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.gradeLabel {
+  font-size: 18px;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--color-zblack);
+}
+
+.gradeArrow {
+  font-size: 11px;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.statusChip {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 99px;
+
+  &.current {
+    background: rgba(212, 175, 55, 0.15);
+    color: #856a0a;
+  }
+
+  &.done {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  &.locked {
+    background: var(--color-zbg);
+    color: var(--color-muted);
+  }
+}
+
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkIcon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 11px;
+
+  &.met {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  &.unmet {
+    background: #fee2e2;
+    color: var(--color-danger);
+  }
+
+  &.locked {
+    background: var(--color-zbg);
+    color: var(--color-muted);
+  }
+}
+
+.checkLabel {
+  font-size: 12px;
+  color: var(--color-text);
+  flex: 1;
+}
+
+.checkValue {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.allMetBanner {
+  margin-top: 14px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #d1fae5;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
